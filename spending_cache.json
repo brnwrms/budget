@@ -1,9 +1,9 @@
 {
   "spending": {
     "day": 0.0,
-    "week": 609.77,
-    "month": 8678.6
+    "week": 0.0,
+    "month": 8697.43
   },
-  "last_sync": "2026-11-29T23:29:04.876360-08:00",
-  "transactions_through": "2026-11-28"
+  "last_sync": "2026-11-30T13:01:36.975671-08:00",
+  "transactions_through": "2026-11-29"
 }
